@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Boussafa S.A.R.L – Moroccan distributor of perfumes and cosmetics. Corporate, elegant, and modern landing page.">
+    <title>Boussafa S.A.R.L — Beauty Distribution in Morocco</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header id="site-header" aria-label="Site header">
+      <div class="container wrap">
+        <div class="brand">
+          <img src="assets/images/logo-header.png" alt="Boussafa S.A.R.L Logo" class="header-logo" loading="eager">
+          <span class="brand-name serif">Boussafa S.A.R.L</span>
+        </div>
+        <nav aria-label="Primary navigation">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Portfolio</a></li>
+            <li><a href="#network">Network</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home" class="container">
+      <section class="hero hero-section">
+        <div class="hero-video-container" aria-label="Hero background video">
+          <video id="hero-video" autoplay muted playsinline loop preload="auto" poster="assets/videos/hero-poster.jpg">
+            <source src="assets/videos/hero-background.webm" type="video/webm">
+            <source src="assets/videos/hero-background.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <div class="video-overlay"></div>
+        </div>
+        <div class="hero-container">
+          <div class="hero-overlay glass-hero-card">
+            <div class="hero-text-content text-content">
+              <h1 class="hero-title">Your Trusted Beauty Partner in Morocco.</h1>
+              <p class="hero-subtitle line-3">Distributor of global cosmetics, perfumes, and beauty brands since 2002</p>
+              <a href="#about" class="hero-btn btn line-4" aria-label="Discover our expertise">Discover Our Expertise</a>
+            </div>
+            <div class="hero-logo">
+              <img src="assets/images/logo-section1.png" alt="Boussafa S.A.R.L Logo" loading="eager">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="grid cols-2 about dynamic-about" style="position:relative">
+        <div class="about-bg" aria-hidden="true" style="position:absolute;top:0;left:0;right:0;bottom:0;width:100%;height:100%;z-index:0">
+          <canvas class="about-bg-canvas" id="about-particles" style="position:absolute;top:0;left:0;width:100%;height:100%"></canvas>
+          <div class="about-bg-gradient" style="position:absolute;top:0;left:0;width:100%;height:100%"></div>
+          <div class="about-bg-shimmer" style="position:absolute;top:0;left:0;width:100%;height:100%"></div>
+        </div>
+        <div class="reveal" style="position:relative;z-index:2">
+          <div class="about-paper">
+            <h2 class="section-title animated-title serif">
+              <span class="slashes" aria-hidden="true">///</span>
+              <span class="title-text">ABOUT&nbsp;US</span>
+            </h2>
+            <p class="animated-text">
+              Founded in
+              <span class="year-2002" data-tooltip="Year Boussafa S.A.R.L was founded">2002</span>,
+              Boussafa S.A.R.L is a
+              <span class="leading-distributor" data-tooltip="Key partner for perfumes, cosmetics and beauty in Morocco">leading distributor</span>
+              of cosmetics, perfumes, skincare, haircare, and beauty accessories in Morocco.
+              <br><br>
+              Based in
+              <span class="location-derb" data-tooltip="Historic wholesale district in Casablanca">Derb Omar</span>,
+              the nation’s largest cosmetics wholesale hub, the company is recognized for more than
+              <span class="years-23" data-tooltip="Proven track record in the beauty industry">23 years</span>
+              of reliability, professionalism, and strong market expertise.
+              <br><br>
+              We connect
+              <span class="global-brands" data-tooltip="International and regional beauty partners">global beauty brands</span>
+              with the fast-growing Moroccan market through trust, performance, and long-term partnerships.
+            </p>
+            <button class="about-replay btn" type="button">Replay animation</button>
+          </div>
+        </div>
+        <div class="reveal about-image-wrapper" style="position:relative;z-index:2">
+          <img src="assets/images/about-us.jpg" alt="Boussafa S.A.R.L team and operations" loading="lazy">
+        </div>
+      </section>
+
+      <section class="mv our-purpose-section with-bg-image">
+        <div class="purpose-bg-image"></div>
+        <div class="container purpose-content">
+          <h2 class="section-title serif purpose-title">OUR PURPOSE</h2>
+          <div class="grid cols-2 purpose-grid">
+            <div class="item reveal purpose-card mission-block" aria-label="Mission">
+              <div class="icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6.5 9.5l3 3m8-3l-3 3"/>
+                  <path d="M9 12.5l2 2 2-2 2 2"/>
+                  <path d="M8 10.5l2 1.8M16 10.5l-2 1.8"/>
+                  <path d="M12 7.8l.6 1.2 1.3.2-1 .8.3 1.2-1.2-.6-1.2.6.3-1.2-1-.8 1.3-.2z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="serif">Mission</h3>
+                <p>To build lasting partnerships with international beauty brands and support their growth.</p>
+              </div>
+            </div>
+            <div class="item reveal purpose-card vision-block" aria-label="Vision">
+              <div class="icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="7"/>
+                  <path d="M12 5v5l3 2"/>
+                  <path d="M12 12l-3 5"/>
+                  <path d="M4.2 12h1.6M18.2 12h1.6M12 4.2v1.6M12 18.2v1.6"/>
+                  <path d="M12 9.2l.5 1 1.2.2-.9.7.3 1.1-1.1-.6-1.1.6.3-1.1-.9-.7 1.2-.2z"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="serif">Vision</h3>
+                <p>To become a pan-African leader in beauty brand manufacturing and distribution.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="figures" class="figures">
+        <div class="container" style="text-align: center;">
+          <h2 class="section-title">IN NUMBERS</h2>
+          <div class="grid cols-3">
+            <div class="card stat reveal" aria-label="Years of industry experience"><div class="value" data-target="23">0</div><div class="label">years of industry experience</div></div>
+            <div class="card stat reveal" aria-label="Wholesale shops supplied"><div class="value" data-target="20">0</div><div class="label">wholesale shops supplied</div></div>
+            <div class="card stat reveal" aria-label="Containers imported annually"><div class="value" data-target="100">0</div><div class="label">containers imported annually</div></div>
+            <div class="card stat reveal" aria-label="Regular nationwide clients"><div class="value" data-target="1000">0</div><div class="label">regular nationwide clients</div></div>
+            <div class="card stat reveal" aria-label="Employees"><div class="value" data-target="100">0</div><div class="label">employees</div></div>
+            <div class="card stat reveal" aria-label="Warehouses"><div class="value" data-target="3">0</div><div class="label">warehouses</div></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="products" class="portfolio product-carousel-section">
+        <div class="container">
+          <div class="section-header">
+          <h2 class="section-title">PRODUCT PORTFOLIO</h2>
+            <p class="section-subtitle">Premium beauty & cosmetic distribution</p>
+          </div>
+          <div class="carousel-wrapper">
+            <button class="carousel-btn prev" aria-label="Previous">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 18L9 12L15 6"/>
+              </svg>
+            </button>
+            <button class="carousel-btn next" aria-label="Next">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18L15 12L9 6"/>
+              </svg>
+            </button>
+            <div class="carousel-container">
+              <div class="carousel-track">
+                <div class="product-card reveal" aria-label="Perfumes">
+                  <div class="product-image">
+                    <img src="assets/images/perfumes.jpg" alt="Premium Perfumes" loading="lazy">
+                    <div class="image-overlay"></div>
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-title serif">Perfumes</h3>
+                    <p class="product-desc">Fine fragrances & luxury scents</p>
+                    <span class="product-category">Fragrances</span>
+                  </div>
+                </div>
+                <div class="product-card reveal" aria-label="Skincare">
+                  <div class="product-image">
+                    <img src="assets/images/skincare.jpg" alt="Skincare Products" loading="lazy">
+                    <div class="image-overlay"></div>
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-title serif">Skincare</h3>
+                    <p class="product-desc">Dermatological treatments & care</p>
+                    <span class="product-category">Beauty</span>
+                  </div>
+                </div>
+                <div class="product-card reveal" aria-label="Makeup">
+                  <div class="product-image">
+                    <img src="assets/images/makeup.jpg" alt="Makeup Collection" loading="lazy">
+                    <div class="image-overlay"></div>
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-title serif">Makeup</h3>
+                    <p class="product-desc">Color cosmetics & beauty tools</p>
+                    <span class="product-category">Cosmetics</span>
+                  </div>
+                </div>
+                <div class="product-card reveal" aria-label="Haircare">
+                  <div class="product-image">
+                    <img src="assets/images/haircaire.jpg" alt="Haircare Products" loading="lazy">
+                    <div class="image-overlay"></div>
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-title serif">Haircare</h3>
+                    <p class="product-desc">Professional salon products</p>
+                    <span class="product-category">Hair</span>
+                  </div>
+                </div>
+                <div class="product-card reveal" aria-label="Accessories">
+                  <div class="product-image">
+                    <img src="assets/images/accessories.jpg" alt="Beauty Accessories" loading="lazy">
+                    <div class="image-overlay"></div>
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-title serif">Accessories</h3>
+                    <p class="product-desc">Tools, brushes & beauty essentials</p>
+                    <span class="product-category">Tools</span>
+                  </div>
+                </div>
+                <div class="product-card reveal" aria-label="Professional">
+                  <div class="product-image">
+                    <img src="assets/images/professional.jpg" alt="Professional Products" loading="lazy">
+                    <div class="image-overlay"></div>
+                  </div>
+                  <div class="product-content">
+                    <h3 class="product-title serif">Professional Salon Tools</h3>
+                    <p class="product-desc">High-quality equipment for salon professionals</p>
+                    <span class="product-category">Salon</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-dots">
+              <span class="dot active" data-index="0" aria-label="Perfumes"></span>
+              <span class="dot" data-index="1" aria-label="Skincare"></span>
+              <span class="dot" data-index="2" aria-label="Salon Products"></span>
+              <span class="dot" data-index="3" aria-label="Tools & Accessories"></span>
+              <span class="dot" data-index="4" aria-label="Professional Salon Tools"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="network" style=" 
+        position: relative; 
+        min-height: 600px; 
+        padding: 80px 0; 
+        width: 100vw; 
+        margin-left: calc(-50vw + 50%); 
+        left: 0; 
+        right: 0; 
+        overflow: hidden; 
+      "> 
+        
+        <!-- Background Container - This ensures no borders --> 
+        <div style=" 
+          position: absolute; 
+          top: 0; 
+          left: 0; 
+          width: 100%; 
+          height: 100%; 
+          background: 
+            linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.3)), 
+            url('assets/images/network-background.png'); 
+          background-size: cover; 
+          background-position: center; 
+          background-repeat: no-repeat; 
+          z-index: 0; 
+          transform: scale(1.01); 
+        "></div> 
+        
+        <!-- Content - Keep everything you already have --> 
+        <div class="container reveal-container" style="position: relative; z-index: 1; color: white;"> 
+          
+          <div style=" 
+            background: rgba(0,0,0,0.4); 
+            backdrop-filter: blur(10px); 
+            border-radius: 20px; 
+            padding: 40px; 
+            max-width: 900px; 
+            margin: 0 auto; 
+            border: 1px solid rgba(255,255,255,0.1); 
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2); 
+          "> 
+            
+            <h2 class="network-title reveal" style=" 
+              font-size: 3rem; 
+              color: #FFFFFF; 
+              text-align: center; 
+              margin-bottom: 20px; 
+              text-shadow: 0 4px 15px rgba(0,0,0,0.6); 
+              font-family: 'Playfair Display', serif; 
+              letter-spacing: 1px; 
+            "> 
+              A NATIONWIDE TRUSTED ECOSYSTEM 
+            </h2> 
+            
+            <p class="network-description reveal" style=" 
+              font-size: 1.3rem; 
+              color: rgba(255,255,255,0.95); 
+              text-align: center; 
+              max-width: 700px; 
+              margin: 0 auto 40px; 
+              line-height: 1.6; 
+            "> 
+              We proudly supply a diverse and loyal client base across Morocco. 
+            </p> 
+            
+            <div class="clients-grid" style=" 
+              display: flex; 
+              flex-wrap: wrap; 
+              justify-content: center; 
+              gap: 15px; 
+            "> 
+              <span class="network-client-item reveal" style=" 
+                background: rgba(255,255,255,0.15); 
+                backdrop-filter: blur(5px); 
+                padding: 12px 24px; 
+                border-radius: 10px; 
+                color: #FFFFFF; 
+                border: 1px solid rgba(255,255,255,0.2); 
+              ">Perfumeries & Parapharmacies</span> 
+              <span class="network-client-item reveal" style=" 
+                background: rgba(255,255,255,0.15); 
+                backdrop-filter: blur(5px); 
+                padding: 12px 24px; 
+                border-radius: 10px; 
+                color: #FFFFFF; 
+                border: 1px solid rgba(255,255,255,0.2); 
+              ">Retailers</span> 
+              <span class="network-client-item reveal" style=" 
+                background: rgba(255,255,255,0.15); 
+                backdrop-filter: blur(5px); 
+                padding: 12px 24px; 
+                border-radius: 10px; 
+                color: #FFFFFF; 
+                border: 1px solid rgba(255,255,255,0.2); 
+              ">Hair Salons</span> 
+              <span class="network-client-item reveal" style=" 
+                background: rgba(255,255,255,0.15); 
+                backdrop-filter: blur(5px); 
+                padding: 12px 24px; 
+                border-radius: 10px; 
+                color: #FFFFFF; 
+                border: 1px solid rgba(255,255,255,0.2); 
+              ">Hypermarkets</span> 
+              <span class="network-client-item reveal" style=" 
+                background: rgba(255,255,255,0.15); 
+                backdrop-filter: blur(5px); 
+                padding: 12px 24px; 
+                border-radius: 10px; 
+                color: #FFFFFF; 
+                border: 1px solid rgba(255,255,255,0.2); 
+              ">Supermarkets</span> 
+            </div> 
+          </div>
+        </div>
+      </section>
+
+      <section id="nationwide-distribution" class="coverage-map">
+        <div class="container">
+          <h2 class="coverage-title nationwide-title nationwide-title-stacked reveal">
+            <span class="line-1">NATIONWIDE</span>
+            <span class="line-2">DISTRIBUTION</span>
+          </h2>
+          <div class="nationwide-section">
+            <div class="text-content">
+              <div class="coverage-description nationwide-text-card">
+                <p class="nationwide-paragraph reveal">We ensure seamless nationwide coverage, operating through an extensive and reliable distribution network that serves every major commercial hub across Morocco. From the bustling economic center of Casablanca and the cultural heart of Marrakech, to the historic lanes of Fez and the coastal vibrancy of Agadir, our logistics are tailored for efficiency and reach. Our presence extends to Tangier in the north, Rabat the capital, and Oujda in the east, connecting premium cosmetics and fragrances to retailers and partners wherever they are. This strategic geographic footprint guarantees timely delivery, consistent availability, and dedicated local support making us a trusted partner from coast to coast.</p>
+              </div>
+            </div>
+            <div class="map-content">
+              <div style="max-width: 500px; width: 100%; margin: 0;">
+                <img class="nationwide-map" src="assets/images/moroccan-map-transparent.png" alt="Morocco Map" style="width: 100%; height: auto;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="infrastructure" class="infrastructure">
+        <div class="container">
+          <h2 class="infra-title" style="text-align: center; font-size: 2.5rem; margin-bottom: 20px;">INFRASTRUCTURE</h2>
+          <div class="infra-stats" style="text-align: center; margin-bottom: 40px;">
+            <p style="font-size: 1.2rem;">
+              2,000 m² warehouse<br>
+              700 m² warehouse (two floors)<br>
+              10,000m² logistic center under construction (opening 2026)<br>
+              Ports used: Casablanca & Tangier Med
+            </p>
+          </div>
+          <div class="infra-values" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; max-width: 1100px; margin: 0 auto;">
+            <div class="infra-value-item" style="text-align: center;">
+              <div style="width: 100%; height: 220px; background: #f5f0e6; border-radius: 12px; overflow: hidden; margin-bottom: 15px; display: flex; align-items: center; justify-content: center; color: #5A4A3A; font-size: 0.9rem;">
+                <img src="assets/images/infra-warehouse1.jpg" alt="Main Warehouse" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.style.display='none'; this.parentElement.innerHTML='<div>Warehouse 1 Image<br>(2000 m²)</div>';">
+              </div>
+              <h3 class="infra-value-title" style="margin: 0; font-size: 1.1rem;">Reliability</h3>
+              <p style="margin: 5px 0 0; color: #5A4A3A; font-size: 0.9rem;"></p>
+            </div>
+            <div class="infra-value-item" style="text-align: center;">
+              <div style="width: 100%; height: 220px; background: #f5f0e6; border-radius: 12px; overflow: hidden; margin-bottom: 15px; display: flex; align-items: center; justify-content: center; color: #5A4A3A; font-size: 0.9rem;">
+                <img src="assets/images/infra-warehouse2.jpg" alt="Secondary Warehouse" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.style.display='none'; this.parentElement.innerHTML='<div>Warehouse 2 Image<br>(700 m²)</div>';">
+              </div>
+              <h3 class="infra-value-title" style="margin: 0; font-size: 1.1rem;">Commitment</h3>
+              <p style="margin: 5px 0 0; color: #5A4A3A; font-size: 0.9rem;"></p>
+            </div>
+            <div class="infra-value-item" style="text-align: center;">
+              <div style="width: 100%; height: 220px; background: #f5f0e6; border-radius: 12px; overflow: hidden; margin-bottom: 15px; display: flex; align-items: center; justify-content: center; color: #5A4A3A; font-size: 0.9rem;">
+                <img src="assets/images/infra-logistics.jpg" alt="Future Logistic Center" style="width: 100%; height: 100%; object-fit: cover;" onerror="this.style.display='none'; this.parentElement.innerHTML='<div>Logistic Center<br>(Coming 2026)</div>';">
+              </div>
+              <h3 class="infra-value-title" style="margin: 0; font-size: 1.1rem;">Partnership</h3>
+              <p style="margin: 5px 0 0; color: #5A4A3A; font-size: 0.9rem;"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="partners-section" class="partners-section">
+        <div class="container">
+          <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 50px; font-family: 'Playfair Display', serif; color: #2C1810;">Our Partners</h2>
+          <div class="partners-carousel-wrapper">
+            <div class="partners-carousel-track">
+              <div class="partners-logo-item"><img src="assets/images/partners/logo1.png" alt="Partner Logo 1" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo2.png" alt="Partner Logo 2" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo3.png" alt="Partner Logo 3" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo4.png" alt="Partner Logo 4" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo5.png" alt="Partner Logo 5" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo6.png" alt="Partner Logo 6" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo7.png" alt="Partner Logo 7" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo8.png" alt="Partner Logo 8" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo9.png" alt="Partner Logo 9" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo10.png" alt="Partner Logo 10" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo11.png" alt="Partner Logo 11" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo12.png" alt="Partner Logo 12" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo13.png" alt="Partner Logo 13" loading="lazy"></div>
+              <!-- Duplicate set for seamless loop -->
+              <div class="partners-logo-item"><img src="assets/images/partners/logo1.png" alt="Partner Logo 1" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo2.png" alt="Partner Logo 2" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo3.png" alt="Partner Logo 3" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo4.png" alt="Partner Logo 4" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo5.png" alt="Partner Logo 5" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo6.png" alt="Partner Logo 6" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo7.png" alt="Partner Logo 7" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo8.png" alt="Partner Logo 8" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo9.png" alt="Partner Logo 9" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo10.png" alt="Partner Logo 10" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo11.png" alt="Partner Logo 11" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo12.png" alt="Partner Logo 12" loading="lazy"></div>
+              <div class="partners-logo-item"><img src="assets/images/partners/logo13.png" alt="Partner Logo 13" loading="lazy"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section" style="position: relative; min-height: 600px; padding: 80px 0; width: 100vw; margin-left: calc(-50vw + 50%); left: 0; right: 0; overflow: hidden; color: white;">
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.5)), url('assets/images/contact-bg.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; z-index: 0;"></div>
+        <div class="container" style="position: relative; z-index: 1;">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; max-width: 1200px; margin: 0 auto;">
+            <div class="contact-info">
+              <h2 class="contact-title" style="font-size: 3rem; margin-bottom: 20px; font-family: 'Playfair Display', serif;">Contact Us</h2>
+              <div class="contact-details">
+                <div style="margin-bottom: 20px;">
+                  <div style="font-weight: 600; margin-bottom: 5px;">Email</div>
+                  <a href="mailto:info@boussafa.ma" style="color: #D4AF37; text-decoration: none; transition: opacity 0.2s ease;">info@boussafa.ma</a>
+                </div>
+                <div style="margin-bottom: 20px;">
+                  <div style="font-weight: 600; margin-bottom: 5px;">Phone</div>
+                  <a href="tel:+212661322648" style="color: #D4AF37; text-decoration: none; transition: opacity 0.2s ease;">+212 661 32 26 48</a>
+                </div>
+                <div>
+                  <div style="font-weight: 600; margin-bottom: 5px;">Location</div>
+                  <div style="opacity: 0.9;">Casablanca, Morocco</div>
+                </div>
+              </div>
+            </div>
+            <div class="contact-form" style="background: rgba(255,255,255,0.1); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); border-radius: 20px; padding: 40px; box-shadow: 0 20px 40px rgba(0,0,0,0.2);">
+              <h3 class="form-title" style="font-size: 1.5rem; margin-bottom: 25px;">Send a Message</h3>
+              <form action="mailto:info@boussafa.ma" method="post" style="display: grid; gap: 20px;">
+                <div class="input">
+                  <label for="contact-name" style="display: block; margin-bottom: 8px; font-weight: 500;">Name</label>
+                  <input id="contact-name" name="name" type="text" required aria-required="true" style="width: 100%; padding: 12px 16px; border: 1px solid rgba(255,255,255,0.3); border-radius: 8px; background: rgba(255,255,255,0.1); color: white; font-size: 1rem; transition: border-color 0.2s ease, background 0.2s ease;" placeholder="Your Name">
+                </div>
+                <div class="input">
+                  <label for="contact-email" style="display: block; margin-bottom: 8px; font-weight: 500;">Email</label>
+                  <input id="contact-email" name="email" type="email" required aria-required="true" style="width: 100%; padding: 12px 16px; border: 1px solid rgba(255,255,255,0.3); border-radius: 8px; background: rgba(255,255,255,0.1); color: white; font-size: 1rem; transition: border-color 0.2s ease, background 0.2s ease;" placeholder="Your Email">
+                </div>
+                <div class="input">
+                  <label for="contact-message" style="display: block; margin-bottom: 8px; font-weight: 500;">Message</label>
+                  <textarea id="contact-message" name="message" rows="5" required aria-required="true" style="width: 100%; padding: 12px 16px; border: 1px solid rgba(255,255,255,0.3); border-radius: 8px; background: rgba(255,255,255,0.1); color: white; font-size: 1rem; resize: vertical; transition: border-color 0.2s ease, background 0.2s ease; font-family: inherit;" placeholder="Your Message"></textarea>
+                </div>
+                <button type="submit" style="padding: 14px 28px; background: linear-gradient(135deg, #D4AF37, #B8941F); color: white; border: none; border-radius: 8px; font-size: 1rem; font-weight: 600; cursor: pointer; transition: transform 0.2s ease, box-shadow 0.2s ease; box-shadow: 0 4px 15px rgba(212,175,55,0.3);">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+
+    <footer class="footer container" role="contentinfo">
+      <div>© Boussafa S.A.R.L. All rights reserved.</div>
+    </footer>
+  </body>
+</html>
